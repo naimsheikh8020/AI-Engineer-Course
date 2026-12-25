@@ -1,0 +1,3 @@
+Bug Report: Password reset email never arrives
+
+Some users do not receive password reset emails. The application says that the email was sent successfully, but no message appears in the inbox or spam folder. The issue affects users with addresses from two corporate email domains. Gmail users appear unaffected. Three users are currently unable to regain access to their accounts. The mail provider dashboard shows an increase in rejected messages.

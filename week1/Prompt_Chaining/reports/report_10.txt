@@ -1,0 +1,3 @@
+Bug Report: Application becomes unavailable after cache refresh
+
+The application becomes unavailable for approximately four minutes whenever the production cache is cleared. During this period, users see a 503 Service Unavailable page. The issue affects all users and has occurred during two scheduled maintenance windows. Normal service returns without manual intervention. The operations team suspects that the application sends too many simultaneous requests to the database while the cache is rebuilding.

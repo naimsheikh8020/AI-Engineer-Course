@@ -1,0 +1,3 @@
+Bug Report: Dashboard chart labels overlap
+
+On laptop screens with a resolution of 1366 by 768, some dashboard chart labels overlap and become difficult to read. The issue does not occur on larger monitors. The chart data itself is correct, and users can still access the underlying table. The problem began after a frontend styling update. There are no reports of missing or incorrect business data.

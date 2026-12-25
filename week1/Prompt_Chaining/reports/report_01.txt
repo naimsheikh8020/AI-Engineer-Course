@@ -1,0 +1,3 @@
+Bug Report: Login fails intermittently
+
+Several users report that logging in sometimes returns a 500 Internal Server Error. The issue happens more often between 9:00 AM and 11:00 AM when traffic is high. Refreshing the page sometimes allows the user to log in. The problem started after the latest authentication service deployment. Affected users cannot access their dashboards until login succeeds. Browser console shows no consistent error. The backend logs contain occasional database connection timeout messages.

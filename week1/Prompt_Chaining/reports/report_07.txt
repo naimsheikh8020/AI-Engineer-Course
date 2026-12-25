@@ -1,0 +1,3 @@
+Bug Report: Unauthorized users can view private project details
+
+A user with a basic account discovered that changing the project ID in the URL allows them to view details of a project belonging to another organization. The user cannot edit the project, but can see its name, description, and member email addresses. The behavior was reproduced with two test accounts from separate organizations. This appears to be an access-control problem. The team has not yet confirmed how many records may be exposed.

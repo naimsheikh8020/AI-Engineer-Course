@@ -1,0 +1,3 @@
+Bug Report: Search results ignore selected category
+
+When a user selects the 'Books' category and searches for a product, results sometimes include products from other categories. Clearing the filters and searching again can fix the issue. The problem has been reproduced on the staging environment but not on every attempt. Users can still search without selecting a category. No data appears to be changed or lost.

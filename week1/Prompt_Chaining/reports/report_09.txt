@@ -1,0 +1,3 @@
+Bug Report: Exported CSV contains incorrect date format
+
+The CSV export feature changes dates from DD-MM-YYYY to MM-DD-YYYY for some records. This causes confusion for customers in regions that use day-first dates. The dates shown inside the application are correct. The issue affects exports created after the recent reporting update. No records are modified in the database, but customers may misinterpret exported reports.

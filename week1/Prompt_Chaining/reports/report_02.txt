@@ -1,0 +1,3 @@
+Bug Report: Profile photo upload is too slow
+
+Uploading a profile photo takes around 25 to 40 seconds for images larger than 2 MB. Smaller images upload normally. Users can still use the rest of the application while the upload is running. The issue occurs on Chrome and Firefox. There is no error message, and the image eventually appears. Support has received six complaints this month.

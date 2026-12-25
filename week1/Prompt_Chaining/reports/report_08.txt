@@ -1,0 +1,3 @@
+Bug Report: Mobile navigation menu will not close
+
+On some Android devices, tapping a navigation link opens the correct page but leaves the mobile menu covering part of the screen. Reloading the page clears the menu. The issue occurs in Chrome on Android 14 and has been reported by four users. Desktop navigation works correctly. Users can still reach all pages, but the mobile experience is frustrating.

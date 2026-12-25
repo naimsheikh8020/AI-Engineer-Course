@@ -1,0 +1,24 @@
+{
+  "total_bugs": 10,
+  "top_3_bugs": [
+    {
+      "filename": "report_10.txt",
+      "title": "Application becomes unavailable after cache refresh",
+      "severity": "Critical",
+      "reason": "The outage affects all users for several minutes, causing a complete service interruption and significant impact on availability and user experience."
+    },
+    {
+      "filename": "report_03.txt",
+      "title": "Checkout charges customers twice",
+      "severity": "Critical",
+      "reason": "Direct financial harm caused by duplicate charges"
+    },
+    {
+      "filename": "report_07.txt",
+      "title": "Unauthorized users can view private project details",
+      "severity": "High",
+      "reason": "Sensitive project details and member email addresses are exposed to users without proper authorization."
+    }
+  ],
+  "overall_summary": "The bug reports cover critical issues affecting authentication, payment, security, performance, and UI. The most severe problems involve application downtime, duplicate charges, and unauthorized data exposure."
+}
