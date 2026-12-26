@@ -26,7 +26,6 @@ def summarize_text(text):
             }
         ]
     )
-
     return response.choices[0].message.content
 
 
@@ -46,7 +45,6 @@ def translate_text(summary):
             }
         ]
     )
-
     return response.choices[0].message.content
 
 
